@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doris Privacy Policy</title>
+<style>
+  body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:780px;margin:40px auto;padding:0 20px;color:#1a1a2e;line-height:1.6}
+  h1{font-size:1.9rem} h2{margin-top:1.8em;font-size:1.25rem} h3{font-size:1.05rem}
+  code{background:#f4f4f7;padding:1px 5px;border-radius:4px} small{color:#666}
+  table{border-collapse:collapse;width:100%;margin:1em 0} th,td{border:1px solid #ddd;padding:8px;text-align:left;font-size:.95rem}
+</style>
+</head>
+<body>
+<h1>Doris — Privacy Policy</h1>
+<p><small>Last updated: 9 June 2026. Applies to the Doris Android app (package <code>com.doris.lifechapters</code>).</small></p>
+
+<p>Doris turns the moments you choose to share into a private, AI-written memoir. We built Doris privacy-first: you choose every source, Doris works from short summaries rather than raw files, and you can turn anything off or delete everything at any time. This policy explains exactly what we collect, why, who processes it, and the controls you have.</p>
+
+<h2>1. Who we are</h2>
+<p>Doris is operated by Doris Legacy AI, LLC ("Doris", "we"). Contact: <a href="mailto:hintonmba@gmail.com">hintonmba@gmail.com</a>.</p>
+
+<h2>2. What we collect, and why</h2>
+<p>We only collect what you authorize, and only to build and improve <em>your</em> memoir. You grant each source explicitly.</p>
+<table>
+<tr><th>Data</th><th>Source</th><th>Why</th></tr>
+<tr><td>Name &amp; email</td><td>Sign-in (Google or email, via Firebase Authentication)</td><td>Create and secure your account</td></tr>
+<tr><td>Photos</td><td>Photos you pick or capture (with your permission)</td><td>Become memory anchors in your chapters; processed into short captions</td></tr>
+<tr><td>Approximate &amp; precise location</td><td>Device location (with your permission)</td><td>Map your day to the places it happened</td></tr>
+<tr><td>Health &amp; fitness (steps, sleep)</td><td>Health Connect (with your permission)</td><td>Enrich the day's chapter (e.g. "a long walk", "rested well")</td></tr>
+<tr><td>Calendar events</td><td>Device calendar (with your permission)</td><td>Anchor real events in the day's chapter</td></tr>
+<tr><td>Email highlights (sender name + subject only)</td><td>Android notification access (with your permission)</td><td>Surface reservations/events — never the email body or your mailbox</td></tr>
+<tr><td>Social profile info</td><td>Handles/links you add, fetched via official public APIs</td><td>Background context you opt into; we never scrape or store passwords or post</td></tr>
+<tr><td>Music activity</td><td>Spotify (if you connect it)</td><td>Optional context for the day</td></tr>
+<tr><td>Your notes, check-ins &amp; memoir content</td><td>You</td><td>The journal itself</td></tr>
+<tr><td>Device activity (screen-on / charging samples)</td><td>On-device</td><td>Infer your wake/sleep window so chapters span your real day</td></tr>
+<tr><td>Diagnostics / crash data</td><td>Firebase Crashlytics</td><td>Stability — our diagnostics are content-free (no journal text)</td></tr>
+<tr><td>Subscription status</td><td>Google Play Billing</td><td>Manage Doris Premium</td></tr>
+</table>
+<p>We do <strong>not</strong> sell your data, use it for advertising, or build advertising profiles. Doris is not a social network — your memoir is private to you.</p>
+
+<h2>3. On-device summaries &amp; redaction</h2>
+<p>Wherever possible Doris keeps a short, redacted <em>summary</em> of a signal rather than the raw file or message. Before any content is sent for AI processing it passes a redaction step that removes secrets, tokens, email addresses, and precise coordinates.</p>
+
+<h2>4. AI processing</h2>
+<p>Your daily chapters are composed, and read aloud, by AI models. To keep credentials secure, AI runs through our backend (Google Cloud Functions) — no AI key is shipped in the app. The backend sends only the redacted summaries to our AI service providers (Google Gemini and OpenAI) to generate text and audio on our behalf. These providers process the data to return a result and, under their API terms, do not use it to train their models. Audio narration is generated on demand and cached on your device for replay.</p>
+
+<h2>5. Where your data is stored</h2>
+<p>Account data, moments, and chapters are stored in Google Firebase (Firestore, Authentication) and protected by Firebase App Check (Play Integrity). Data is encrypted in transit (HTTPS/TLS) and at rest. Generated audio and some caches stay on your device.</p>
+
+<h2>6. Sharing</h2>
+<p>We share data only with the service providers needed to run Doris — Google Firebase/Cloud (hosting, auth, storage), Google Gemini and OpenAI (AI processing), and Google Play (billing) — each acting on our instructions. We do not share your data with third parties for their own purposes.</p>
+
+<h2>7. Your controls</h2>
+<ul>
+<li><strong>Choose sources:</strong> connect only what you want in Connections; revoke any source anytime.</li>
+<li><strong>Delete data:</strong> in Privacy Controls you can delete connector data, screen-session data, social profiles, clear the local cache, or wipe your account and all data.</li>
+<li><strong>Permissions:</strong> grant or revoke OS permissions (location, photos, calendar, health, notifications) in Android settings at any time.</li>
+<li><strong>Account deletion:</strong> "Delete Account &amp; All Data" removes your account and associated data. You may also email us to request deletion.</li>
+</ul>
+
+<h2>8. Retention</h2>
+<p>We keep your data until you delete it or your account. Deleting your account removes your stored data; backups expire on a rolling basis.</p>
+
+<h2>9. Children</h2>
+<p>Doris is not directed to children under 13 (or the equivalent minimum age in your region) and we do not knowingly collect their data.</p>
+
+<h2>10. Changes</h2>
+<p>We'll update this page and revise the "Last updated" date when our practices change.</p>
+
+<h2>11. Contact</h2>
+<p>Questions or data requests: <a href="mailto:hintonmba@gmail.com">hintonmba@gmail.com</a>.</p>
+</body>
+</html>
